@@ -1,0 +1,5 @@
+Barcode Scanner+ does not collect, store or transmit information about its users, nor usage of the application. The application accesses personal information such as contacts and bookmarks only in order to implement application functionality, such as sharing contacts and bookmarks by QR Codes on screen.
+
+Note that this application accesses third-party services, including Google Books, Google Product Search and Amazon, in order to retrieve additional information following a scan. These third parties receive and may log these requests. No additional information is added to the requests besides the query terms.
+
+Also note that this application links to third-party web sites and applications. Again, no information other than query terms are passed on as part of these links. These sites and applications are separate from and not affiliated with this application, and are not covered by this Privacy Policy.
